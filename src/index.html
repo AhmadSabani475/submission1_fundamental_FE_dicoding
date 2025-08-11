@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Notes App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <script type="module" src="index.js"></script>
+  </head>
+  <body>
+    <nav-bar></nav-bar>
+
+    <main class="flex flex-col justify-center p-4 mx-2">
+      <form class="my-4 border border-gray-300 rounded-lg p-4">
+        <h2 class="text-2xl font-medium my-2">Add Note</h2>
+        <input-title
+          name="title"
+          label="Title"
+          placeholder="Breaking News"
+        ></input-title>
+        <input-body
+          name="body"
+          label="Body"
+          placeholder="shbdakhd"
+        ></input-body>
+      </form>
+      <div id="noteList" class="grid sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  </body>
+</html>
